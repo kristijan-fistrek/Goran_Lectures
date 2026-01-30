@@ -1,0 +1,24 @@
+1. Koje osnovne tipove podataka koristimo? Za svaki napisati za što se koristi.
+
+2. Koji tip podataka bi iskoristio za prikaz nečijeg imena i prezimena?
+
+3. Koji tip podataka bi iskoristio da prikažeš neki redoslijed imena i prezimena?
+
+4. U kojem od ovih slučajeva je ispravno napisana naredba dodjele vrednosti 17 u varijablu x?
+
+        A. 17 = x; B. x = 17; C. x := 17; D. x == 17;
+
+5. Što je deklaracija a što inicijalizacija?
+
+6. Koja je razlika između char i string?
+
+7. Koja je razlika između int i float?
+
+8. Kako se zove zbir podataka prikazan dolje i koji indeks ima slovo A?
+
+        ["B", "L", "K", "A"]
+
+9. Kako bi ispisao i kojim mehanizmom, svako slovo u zbiru podataka iz zadatka 8. ?
+
+10. Koji mehanizam bi upotrijebio da provjeriš dužinu zbira podataka iz zadatka 8. ? 
+    Također, kako bi ispisao "Duži je od 8 karaktera" u slučaju da je njegova dužina veća od 8 karaktera i "Nije duži od 8 karaktera" u slučaju da nije?
